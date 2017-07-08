@@ -1,3 +1,3 @@
 Welcome to the FlaPyDisaster wiki!
 
-Hurricane Docs
+[Hurricane Documentation](https://github.com/cliftbar/FlaPyDisaster/wiki/Hurricane_Documentation)
