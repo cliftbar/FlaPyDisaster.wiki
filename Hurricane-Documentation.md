@@ -92,15 +92,15 @@ cp_mb, r_nmi, lat_deg, fspeed_kts, rmax_nmi, angle_to_center, track_heading, pw_
 
 ### Model Steps
 
-####Calculate maximum gradient wind
+#### Calculate maximum gradient wind
 This step calculates the maximum windspeed in the storm (knots, 10-min 10m) from the Central Pressure, Peripheral Pressure
 Distance from the center of the storm, and the latitude.  If the maximum windspeed is provided, as it is in hurdat, this step
 is skipped.  It makes use of an emperical relationship derived from the following graph for an air density factor
-(see page 50 of the pdf) and defined in the excel file [here](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NWS_23_RadialDecay.xlsx):
+(see page 50 of the pdf) and defined in the excel file [here](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NWS_23_RadialDecay.xlsx):
 
 **K Density Factor, PMH**
 
-![K Density Factor, PMH](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/K_Factor.PNG)
+![K Density Factor, PMH](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/NWS23/K_Factor.PNG)
 
 The line for Knots and Inches Mercury is used, and the relationship is for the PMH.
 
@@ -124,11 +124,11 @@ distance from the center increases.  Radial decay is calculated using a set of e
 
 **Radial Decay: r < rmax**
 
-![Radial Decay: r < rmax](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/RadialDecay_Rmax_Inward.PNG)
+![Radial Decay: r < rmax](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/NWS23/RadialDecay_Rmax_Inward.PNG)
 
 **Radial Decay: r >= rmax**
 
-![Radial Decay: r < rmax](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/RadialDecay_Rmax_Outward.PNG)
+![Radial Decay: r < rmax](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/NWS23/RadialDecay_Rmax_Outward.PNG)
 
 #### Calculate the asymmetry factor
 The asymmetry factor accounts for the forward movement of the storm.  The major components of this factor the heading of the
@@ -142,7 +142,7 @@ file [here](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/
 
 **Inflow Angle, PMH**
 
-![Inflow Angle, PMH](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/InflowAngle_PMH.PNG)
+![Inflow Angle, PMH](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/NWS23/InflowAngle_PMH.PNG)
 
 Using the inflow angle of the current point, inflow angle of the maximum winds, the angle from the center of the storm,
 and the track heading, a beta angle is calculated as below (Note the 90 shift to convert from a bearing to a Cartesian
