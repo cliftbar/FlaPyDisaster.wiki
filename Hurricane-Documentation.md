@@ -39,7 +39,7 @@ containing the wind footprint.
  
 ## NOAA NWS 23
 This program uses the NOAA NWS 23 as the model for footprint calculation.  The model technical paper is linked
-[here](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NOAA_NWS23.pdf) as a pdf.
+[here](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NOAA_NWS23.pdf) as a pdf.
 
 ### Model implementation
 The model is contained in the hurricane module, in [hurricane_nws23.py](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/hurricane/hurricane_nws23.py).  This file is restricted the scope of the mode: calculating the windspeed at a given point from a set of inputs.  The logic and organization for creating a footprint is in [hurricane_utils.py](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/hurricane/hurricane_utils.py).
@@ -120,7 +120,7 @@ max_wind = k_density_factor * ((peripheral_pressure - central_pressure) ^ 0.5) -
 #### Calculate the radial decay factor
 The radial decay factor scales the maximum wind to the windspeed at the point.  Wind speed drops in a predictable way as
 distance from the center increases.  Radial decay is calculated using a set of emperical equation derived from the graphs on page 53 and 54 of the pdf. The relationships are based off of the graphs below and created in the Excel file
-[here](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NWS_23_RadialDecay.xlsx):
+[here](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NWS_23_RadialDecay.xlsx):
 
 **Radial Decay: r < rmax**
 
@@ -138,7 +138,7 @@ The pdf pages are 51, 55, 263, and 281
 The inflow angle (phi) is the radial angle that the wind takes compared to the concentric circle intersecting the current point
 , and is dependant on the radius of max winds and the current radius.
 The inflow angle is calculated using an emperical equation from the graph below and created in the excel
-file [here](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NOAA_NWS23_Inflow_Calcs.xlsx):
+file [here](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NOAA_NWS23_Inflow_Calcs.xlsx):
 
 **Inflow Angle, PMH**
 
