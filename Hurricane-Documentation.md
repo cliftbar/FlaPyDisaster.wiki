@@ -186,3 +186,11 @@ The final output of the model is a point grid representing the maximum windspeed
 * Image band used for storing windspeeds
 * Event bounding box
 * Event resolution in Pixels Per Degree
+
+Here is a sample set of files for Matthew 2016: [.ini](https://github.com/cliftbar/FlaPyDisaster/blob/master/FlaPyDisaster/Documentation/Hurricane/MATTHEW_2016_Sample.ini), [track.txt](https://github.com/cliftbar/FlaPyDisaster/blob/master/FlaPyDisaster/Documentation/Hurricane/MATTHEW_2016_Sample.txt), and PNG footprint
+
+![footprint](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/MATTHEW_2016_Sample.png)
+
+and below is what the footprint looks through the mapping interface
+
+![footprint map](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/MATTHEW_2016_Map.PNG)
