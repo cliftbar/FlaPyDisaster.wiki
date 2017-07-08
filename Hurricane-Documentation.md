@@ -25,7 +25,7 @@ correct the wind speed from 1-min 10m to 10-min 10m
 Other fields are saved when parsing the data file, but are currently unused.
 
 The model expects headers when loading the file.  The program includes a hurdat file current to 2015
-[here](/get_file/Documentation/Hurricane/HURDAT/hurdat2-1851-2015-070616_with_header.txt).  Use this as a reference
+[here](https://raw.githubusercontent.com/cliftbar/FlaPyDisaster/master/FlaPyDisaster/Documentation/Hurricane/HURDAT/hurdat2-1851-2015-070616_with_header.txt).  Use this as a reference
 to format any new files.
  
 ### Unisys Tracks
