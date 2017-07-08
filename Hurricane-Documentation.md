@@ -91,6 +91,7 @@ cp_mb, r_nmi, lat_deg, fspeed_kts, rmax_nmi, angle_to_center, track_heading, pw_
   * Gradient Wind Reduction Factor.  Basically a fudge factor for model uncertainty.  Ranges from 0.75 to 1.05
 
 ### Model Steps
+
 ####Calculate maximum gradient wind
 This step calculates the maximum windspeed in the storm (knots, 10-min 10m) from the Central Pressure, Peripheral Pressure
 Distance from the center of the storm, and the latitude.  If the maximum windspeed is provided, as it is in hurdat, this step
@@ -118,8 +119,7 @@ max_wind = k_density_factor * ((peripheral_pressure - central_pressure) ^ 0.5) -
 
 #### Calculate the radial decay factor
 The radial decay factor scales the maximum wind to the windspeed at the point.  Wind speed drops in a predictable way as
-distance from the center increases.  Radial decay is calculated using a set of emperical equation derived from the graphs
-on page 53 and 54 of the pdf. The relationships are based off of the graphs below and created in the Excel file
+distance from the center increases.  Radial decay is calculated using a set of emperical equation derived from the graphs on page 53 and 54 of the pdf. The relationships are based off of the graphs below and created in the Excel file
 [here](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NWS_23_RadialDecay.xlsx):
 
 **Radial Decay: r < rmax**
@@ -130,7 +130,7 @@ on page 53 and 54 of the pdf. The relationships are based off of the graphs belo
 
 ![Radial Decay: r < rmax](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/RadialDecay_Rmax_Outward.PNG)
 
-####Calculate the asymmetry factor
+#### Calculate the asymmetry factor
 The asymmetry factor accounts for the forward movement of the storm.  The major components of this factor the heading of the
 storm, the angle from the center of the storm to the current point, the distance from center, and the radius of maximum winds.
 The pdf pages are 51, 55, 263, and 281
@@ -165,7 +165,7 @@ asymmetry_factor = 1.5 * (forward_speed ^ 0.63) * (to ^ 0.37) * math.cos(math.ra
 The **to** factor is a unit conversion, and is 1 for the units used in the model.  The exponents are split to make the units
 a separate term.
 
-####Calculate the windspeed
+#### Calculate the windspeed
 The final windspeed equation is: 
 
 ```
