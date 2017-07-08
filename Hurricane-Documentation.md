@@ -39,11 +39,10 @@ containing the wind footprint.
  
 ## NOAA NWS 23
 This program uses the NOAA NWS 23 as the model for footprint calculation.  The model technical paper is linked
-[here](/get_file/Documentation/Hurricane/NWS23/NOAA_NWS23.pdf) as a pdf.
+[here](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NOAA_NWS23.pdf) as a pdf.
 
 ### Model implementation
-The model is contained in the hurricane module, in [hurricane_nws23.py](/get_file/hurricane/hurricane_nws23.py).  This file
-is restricted the scope of the mode: calculating the windspeed at a given point from a set of inputs.  The logic and organization for creating a footprint is in [hurricane_utils.py](/get_file/hurricane/hurricane_utils.py).
+The model is contained in the hurricane module, in [hurricane_nws23.py](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/hurricane/hurricane_nws23.py).  This file is restricted the scope of the mode: calculating the windspeed at a given point from a set of inputs.  The logic and organization for creating a footprint is in [hurricane_utils.py](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/hurricane/hurricane_utils.py).
 
 ### Model Inputs
 The model inputs are detailed below:
@@ -96,11 +95,11 @@ cp_mb, r_nmi, lat_deg, fspeed_kts, rmax_nmi, angle_to_center, track_heading, pw_
 This step calculates the maximum windspeed in the storm (knots, 10-min 10m) from the Central Pressure, Peripheral Pressure
 Distance from the center of the storm, and the latitude.  If the maximum windspeed is provided, as it is in hurdat, this step
 is skipped.  It makes use of an emperical relationship derived from the following graph for an air density factor
-(see page 50 of the pdf) and defined in the excel file [here](/get_file/Documentation/Hurricane/NWS23/NWS_23_RadialDecay.xlsx):
+(see page 50 of the pdf) and defined in the excel file [here](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NWS_23_RadialDecay.xlsx):
 
 **K Density Factor, PMH**
 
-![K Density Factor, PMH](/get_file/Documentation/Hurricane/NWS23/K_Factor.PNG)
+![K Density Factor, PMH](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/K_Factor.PNG)
 
 The line for Knots and Inches Mercury is used, and the relationship is for the PMH.
 
@@ -121,15 +120,15 @@ max_wind = k_density_factor * ((peripheral_pressure - central_pressure) ^ 0.5) -
 The radial decay factor scales the maximum wind to the windspeed at the point.  Wind speed drops in a predictable way as
 distance from the center increases.  Radial decay is calculated using a set of emperical equation derived from the graphs
 on page 53 and 54 of the pdf. The relationships are based off of the graphs below and created in the Excel file
-[here](/get_file/Documentation/Hurricane/NWS23/NWS_23_RadialDecay.xlsx):
+[here](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NWS_23_RadialDecay.xlsx):
 
 **Radial Decay: r < rmax**
 
-![Radial Decay: r < rmax](/get_file/Documentation/Hurricane/NWS23/RadialDecay_Rmax_Inward.PNG)
+![Radial Decay: r < rmax](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/RadialDecay_Rmax_Inward.PNG)
 
 **Radial Decay: r >= rmax**
 
-![Radial Decay: r < rmax](/get_file/Documentation/Hurricane/NWS23/RadialDecay_Rmax_Outward.PNG)
+![Radial Decay: r < rmax](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/RadialDecay_Rmax_Outward.PNG)
 
 ####Calculate the asymmetry factor
 The asymmetry factor accounts for the forward movement of the storm.  The major components of this factor the heading of the
@@ -139,14 +138,14 @@ The pdf pages are 51, 55, 263, and 281
 The inflow angle (phi) is the radial angle that the wind takes compared to the concentric circle intersecting the current point
 , and is dependant on the radius of max winds and the current radius.
 The inflow angle is calculated using an emperical equation from the graph below and created in the excel
-file [here](/get_file/Documentation/Hurricane/NWS23/NOAA_NWS23_Inflow_Calcs.xlsx):
+file [here](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/NOAA_NWS23_Inflow_Calcs.xlsx):
 
 **Inflow Angle, PMH**
 
-![Inflow Angle, PMH](/get_file/Documentation/Hurricane/NWS23/InflowAngle_PMH.PNG)
+![Inflow Angle, PMH](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/Hurricane/NWS23/InflowAngle_PMH.PNG)
 
 Using the inflow angle of the current point, inflow angle of the maximum winds, the angle from the center of the storm,
-and the track heading, a beta angle is calculated as below (Note the 90 shift to convert from a bearing to a cartesian
+and the track heading, a beta angle is calculated as below (Note the 90 shift to convert from a bearing to a Cartesian
 notation, and modulus operators to keep the angle confined to 360 degrees):
 
 ```
@@ -174,7 +173,7 @@ windspeed = (maximum_gradient_wind * gwaf * radial_decay_factor) + asymmetry_fac
 ```
 
 ### Model Outputs
-The final output of the model is a point grid representing the maximum windspeed, in knots (10-min 10m observation), experienced at that point during the lifetime of the hurricane.  That is saved into a PNG image file, along with an ini file containing the following characteristics of the event:
+The final output of the model is a point grid representing the maximum windspeed, in knots (10-min 10m observation), experienced at that point during the lifetime of the hurricane.  That is saved into a PNG image file, along with a .ini file containing the following characteristics of the event:
 * Unique Name
 * Hurdat Basin (if applicable)
 * Radius of Max Winds
