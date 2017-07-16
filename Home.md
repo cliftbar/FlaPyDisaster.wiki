@@ -1,8 +1,11 @@
 # FlaPyDisaster
 Hurricane modelling and mapping program written in Python and Flask, with Leaflet for mapping, implementing the NOAA NWS 23 parametric hurricane model. 
 [FlaPyScala](https://github.com/cliftbar/FlaPyScala) is a companion app for FlaPyDisaster.  FlaPyScala will implement the model calculations in Scala, using the play framework for an api, for better performance thaN the Python implementation.
-## Installation
 
+## ToDo
+See the todo list [here](https://github.com/cliftbar/FlaPyDisaster/wiki/To-Do-List)
+
+## Installation
 ### Environments
 Anaconda is recommended for setting up the python environment for this program.  Install from the appropriate requirements file using `conda install --file conda_requirements_XXXX.txt`.  Explicit has web URLs for the conda packages.
 
