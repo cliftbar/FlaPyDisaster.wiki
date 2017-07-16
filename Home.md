@@ -7,7 +7,7 @@ See the todo list [here](https://github.com/cliftbar/FlaPyDisaster/wiki/To-Do-Li
 
 ## Installation
 ### Environments
-Anaconda is recommended for setting up the python environment for this program.  Install from the appropriate requirements file using `conda install --file conda_requirements_XXXX.txt`.  Explicit has web URLs for the conda packages.
+Anaconda is recommended for setting up the python environment for this program. Everything targets Python 3.5, and everything should work on Windows and Linux. Install from the appropriate requirements file using conda install --file conda_requirements_XXXX.txt. Explicit has web URLs for the conda packages.
 
 Pip can also work, but its not supported right now because GDAL has dependency problems with pip.  GDAL has to be installed on the host machine, and the gdal package will have to be replaced with pygdal.  Note that these restrictions on GDAL might not matter when not using a virtual environment.
 
