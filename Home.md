@@ -12,7 +12,7 @@ Anaconda is recommended for setting up the python environment for this program. 
 Pip can also work, but its not supported right now because GDAL has dependency problems with pip.  GDAL has to be installed on the host machine, and the gdal package will have to be replaced with pygdal.  Note that these restrictions on GDAL might not matter when not using a virtual environment.
 
 ### Example Workflow
-An example workflow is *here* to test that everything is working correctly
+An example workflow is [here](https://github.com/cliftbar/FlaPyDisaster/wiki/Example-Workflow) to test that everything is working correctly
 
 ## Development
 #### IMPORTANT: To run in IDEs in windows with anaconda, the anaconda environment directory (ex: ...\Anaconda2\envs\EnvironmentName) must be included in PATH
