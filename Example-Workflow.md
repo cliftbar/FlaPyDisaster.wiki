@@ -13,4 +13,4 @@ The next step is to calculate a hurricane.  Select an event from the dropdown an
 ### Step 3: View Event On Map
 The next step is to show the event on the map.  The onscreen slider above the map/data table will adjust the split view between the two.  Open the "Event" modal to select what to display, and zoom into the map to see the event.  The "Display" modal has a menu to adjust the color scheme.  Color schemes can be created and saved for future use (the are stored `Path\To\FlaPyDisaster\users\user_config\user_config.ini`
 
-![View Event](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/WorkflowGifs/	ViewMap.gif)
+![View Event](https://github.com/cliftbar/FlaPyDisaster/tree/master/FlaPyDisaster/Documentation/WorkflowGifs/ViewMap.gif)
