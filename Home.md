@@ -6,9 +6,24 @@ Hurricane modelling and mapping program written in Python and Flask, with Leafle
 See the todo list [here](https://github.com/cliftbar/FlaPyDisaster/wiki/To-Do-List)
 
 ## Installation
-### Environments
-Anaconda is recommended for setting up the python environment for this program. Everything targets Python 3.5, and everything should work on Windows and Linux. Install from the appropriate requirements file using conda install --file conda_requirements_XXXX.txt. Explicit has web URLs for the conda packages.
+### Anaconda installation
+Anaconda is recommended for setting up the python environment for this program. Everything targets Python 3.5, and everything should work on Windows and Linux.  OSX support is in progress.  First, add the conda-forge channel using 
+```
+conda config --add channels conda-forge
+```
+Then install from the appropriate requirements file using
+```
+conda install --file conda_requirements_XXXX.txt
+```
 
+### Updating requirements
+Explicit requirements files have specific web URLs for the conda packages, but have the possibility of breaking, especially on Windows.  If this happens, install each package listed in `top_level_requirements.txt`, test the program to make sure everything works with new package versions, and generate a new conda_requirements.txt file for your platform by running 
+```
+python generate_requirements.py
+```
+Once the file is generated, test with a new virtual environment and push it up to get merged.
+
+### Pip
 Pip can also work, but its not supported right now because GDAL has dependency problems with pip.  GDAL has to be installed on the host machine, and the gdal package will have to be replaced with pygdal.  Note that these restrictions on GDAL might not matter when not using a virtual environment.
 
 ### Example Workflow
