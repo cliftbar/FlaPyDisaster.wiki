@@ -7,7 +7,9 @@ See the todo list [here](https://github.com/cliftbar/FlaPyDisaster/wiki/To-Do-Li
 
 ## Installation
 ### Anaconda installation
-Anaconda is recommended for setting up the python environment for this program. Everything targets Python 3.5, and everything should work on Windows and Linux.  Everything will run on OSX as well, use the `conda_requirements_darwin***.txt` files to set up the Anaconda environment, but support will be sparse since I don't have a Mac to test with, only a virtual machine.  First, add the conda-forge channel using 
+Anaconda is recommended for setting up the python environment for this program. Everything targets Python 3.5, and everything should work on Windows and Linux.  Everything will run on OSX as well, use the `conda_requirements_darwin***.txt` files to set up the Anaconda environment, but support will be sparse since I don't have a Mac to test with, only a virtual machine.
+
+First, add the conda-forge channel using 
 ```
 conda config --add channels conda-forge
 ```
